@@ -1,0 +1,2 @@
+# Verification_SFDX_GIT
+Salesforce開発のバージョン管理・システム開発ライフサイクルマネジメントにおけるgitの検証用リポジトリ
